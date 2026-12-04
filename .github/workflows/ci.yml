@@ -2,4 +2,4 @@
 on: workflow_dispatch
 jobs:
   ci:
-    uses: accelerate-data/vibedata-official/.github/workflows/ci.yml@e9b27d5f4e2b69128397ad787d96b93ac457956c  # domain-ci/v0.0.3
+    uses: accelerate-data/vibedata-official/.github/workflows/ci.yml@48516702679b93cda11212fe8cc310cfe5829bbf  # domain-ci/v1.1.0
